@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b75c0319bf3c47148a6260e4ee4e0c03
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _shaderMaterial: {fileID: 2100000, guid: 24ef6962385369a4da1c81421e62f188, type: 2}
+  - _normalTexture: {fileID: 8400000, guid: 01e9d884ea71fc641b9f488cb73bcf93, type: 2}
+  - _depthTexture: {fileID: 8400000, guid: 44bf4a6cecc28be46b67a8441556c8d7, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
