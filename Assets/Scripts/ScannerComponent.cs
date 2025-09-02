@@ -5,6 +5,8 @@ using TMPro;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.Rendering;
+using UnityEngine.VFX;
+using UnityEngine.VFX.Utility;
 
 [CustomEditor(typeof(ScannerComponent))]
 class ScannerEditor : Editor
@@ -26,6 +28,8 @@ public class ScannerComponent : MonoBehaviour
     Transform _mTransform;
     TopographicEffectVolume _volume;
     EdgeDetectionVolume _edgevolume;
+    VisualEffect _vfx;
+    ExposedProperty _scanProperty;
 
     Color colorEdge;
     Color colorLine;
@@ -48,6 +52,8 @@ public class ScannerComponent : MonoBehaviour
         _mTransform = transform;
         _volume = VolumeManager.instance.stack.GetComponent<TopographicEffectVolume>();
         _edgevolume = VolumeManager.instance.stack.GetComponent<EdgeDetectionVolume>();
+        _vfx = GetComponent<VisualEffect>();
+        _scanProperty = "ScanRadious";
     }
 
     // Update is called once per frame
@@ -81,6 +87,9 @@ public class ScannerComponent : MonoBehaviour
             _decayTime -= Time.deltaTime;
             _startDecay = _decayTime > 0.0f;
         }
+
+        _vfx.SetFloat(_scanProperty,_volume.scanRadious.value);
+        _vfx.Reinit();
     }
 
     public void Play()

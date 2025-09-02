@@ -87,7 +87,7 @@ MonoBehaviour:
     m_Value: {x: 0, y: 0, z: 0}
   scanRadious:
     m_OverrideState: 1
-    m_Value: 3.21
+    m_Value: 6.04
   lineFrecuency:
     m_OverrideState: 1
     m_Value: 3.27
@@ -102,4 +102,4 @@ MonoBehaviour:
     m_Value: 0.93
   scanAngle:
     m_OverrideState: 1
-    m_Value: 103
+    m_Value: 150
